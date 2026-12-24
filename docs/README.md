@@ -1,4 +1,3 @@
-@'
 # Assignment 1: Address Book
 
 Full-stack Address Book application built with **React (Vite)**, **Node.js (Express)**, and **MySQL**.
